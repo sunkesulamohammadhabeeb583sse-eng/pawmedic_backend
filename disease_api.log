@@ -1,0 +1,9 @@
+INFO:     Started server process [22728]
+INFO:     Waiting for application startup.
+2026-03-12 22:35:39,569 - app.main - INFO - \U0001f680 Starting Pet Disease Prediction API v2.0.0
+2026-03-12 22:35:39,569 - app.predictor - INFO - Loading YOLOv8 classification model from model\best.pt
+2026-03-12 22:35:39,589 - app.predictor - INFO - Model loaded successfully. Classes: ['Dental Disease in Cat', 'Dental Disease in Dog', 'Distemper in Dog', 'Ear Mites in Cat', 'Eye Infection in Cat', 'Eye Infection in Dog', 'Feline Leukemia', 'Feline Panleukopenia', 'Fungal Infection in Cat', 'Fungal Infection in Dog', 'Hot Spots in Dog', 'Kennel Cough in Dog', 'Mange in Dog', 'Parvovirus in Dog', 'Ringworm in Cat', 'Scabies in Cat', 'Skin Allergy in Cat', 'Skin Allergy in Dog', 'Tick Infestation in Dog', 'Urinary Tract Infection in Cat', 'Worm Infection in Cat', 'Worm Infection in Dog']
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 10000): only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.

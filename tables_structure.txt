@@ -1,0 +1,42 @@
+
+Table: pets
+Column | Type | Null | Key | Default | Extra
+--------------------------------------------------
+id | int(11) | NO | PRI | None | auto_increment
+user_id | int(11) | NO | MUL | None | 
+name | varchar(100) | NO |  | None | 
+breed | varchar(100) | YES |  | None | 
+age | varchar(50) | YES |  | None | 
+gender | varchar(20) | YES |  | None | 
+weight | varchar(50) | YES |  | None | 
+pet_image | longblob | YES |  | None | 
+approval_status | enum('Pending','Approved','Rejected','Under Review') | YES |  | Pending | 
+created_at | timestamp | NO |  | current_timestamp() | 
+updated_at | timestamp | NO |  | current_timestamp() | on update current_timestamp()
+
+Table: scan_reports
+Column | Type | Null | Key | Default | Extra
+--------------------------------------------------
+id | int(11) | NO | PRI | None | auto_increment
+user_id | int(11) | NO | MUL | None | 
+pet_id | int(11) | YES | MUL | None | 
+scan_title | varchar(200) | NO |  | None | 
+confidence | varchar(20) | YES |  | None | 
+severity | int(11) | YES |  | 0 | 
+symptoms | text | YES |  | None | 
+scan_image | longblob | YES |  | None | 
+scan_date | timestamp | NO |  | current_timestamp() | 
+created_at | timestamp | NO |  | current_timestamp() | 
+description | text | YES |  | None | 
+treatment | text | YES |  | None | 
+prevention | text | YES |  | None | 
+
+Table: weight_entries
+Column | Type | Null | Key | Default | Extra
+--------------------------------------------------
+id | int(11) | NO | PRI | None | auto_increment
+pet_id | int(11) | NO | MUL | None | 
+user_id | int(11) | NO | MUL | None | 
+weight | decimal(10,2) | NO |  | None | 
+date | varchar(20) | NO |  | None | 
+created_at | timestamp | NO |  | current_timestamp() | 

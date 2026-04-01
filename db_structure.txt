@@ -1,0 +1,18 @@
+Column | Type | Null | Key | Default | Extra
+--------------------------------------------------
+id | int(11) | NO | PRI | None | auto_increment
+pet_id | int(11) | NO | MUL | None | 
+user_id | int(11) | NO | MUL | None | 
+name | varchar(150) | NO |  | None | 
+date | varchar(20) | NO |  | None | 
+status | enum('upcoming','completed') | YES |  | upcoming | 
+clinic_vet | varchar(150) | YES |  | None | 
+pet_name | varchar(100) | YES |  | None | 
+overdue_days | int(11) | YES |  | 0 | 
+created_at | timestamp | NO |  | current_timestamp() | 
+updated_at | timestamp | NO |  | current_timestamp() | on update current_timestamp()
+veterinarian | varchar(150) | YES |  | None | 
+clinic | varchar(150) | YES |  | None | 
+batch_number | varchar(100) | YES |  | None | 
+notes | text | YES |  | None | 
+next_due_date | varchar(20) | YES |  | None | 
